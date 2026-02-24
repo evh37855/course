@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "nitech-course-docs",
+      "runtimeExecutable": "C:/Users/evh37855/Desktop/proj/nodejs/node.exe",
+      "runtimeArgs": ["./node_modules/nuxt/bin/nuxt.mjs", "dev"],
+      "port": 3000
+    }
+  ]
+}

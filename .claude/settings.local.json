@@ -14,7 +14,8 @@
       "mcp__codex__ping",
       "mcp__codex__help",
       "mcp__codex__listSessions",
-      "mcp__codex__codex"
+      "mcp__codex__codex",
+      "mcp__Claude_Preview__preview_start"
     ],
     "deny": [],
     "ask": [],
