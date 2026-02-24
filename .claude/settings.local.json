@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "Bash",
+      "Glob",
+      "Grep",
+      "Skill(frontend-design)",
+      "Skill(frontend-design:*)",
+      "WebFetch",
+      "WebSearch",
+      "mcp__codex__ping",
+      "mcp__codex__help",
+      "mcp__codex__listSessions",
+      "mcp__codex__codex"
+    ],
+    "deny": [],
+    "ask": [],
+    "defaultMode": "default",
+    "enabledMcpJsonServers": [
+      "codex"
+    ]
+  }
+}
